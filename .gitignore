@@ -1,0 +1,21 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# macOS compressed metadata
+__MACOSX/
+
+# IDE/editor artifacts
+.vscode/
+.idea/
+
+# Logs / temp files
+*.log
+*.tmp
+
+# Backup files
+*~
+*.bak
+``
